@@ -457,19 +457,6 @@ android_app_import {
 }
 
 android_app_import {
-    name: "SatelliteGateway-Phone",
-    owner: "google",
-    apk: "proprietary/product/priv-app/SatelliteGateway-Phone/SatelliteGateway-Phone.apk",
-    preprocessed: true,
-    presigned: true,
-    dex_preopt: {
-        enabled: false,
-    },
-    privileged: true,
-    product_specific: true,
-}
-
-android_app_import {
     name: "WfcActivation",
     owner: "google",
     apk: "proprietary/product/priv-app/WfcActivation/WfcActivation.apk",
@@ -909,4 +896,111 @@ cc_prebuilt_binary {
     },
     prefer: true,
     system_ext_specific: true,
+}
+
+android_app_import {
+    name: "NowPlayingPrebuilt",
+    apk: "proprietary/product/app/NowPlayingPrebuilt/NowPlayingPrebuilt.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    product_specific: true,
+}
+
+android_app_import {
+    name: "CarrierWifi",
+    apk: "proprietary/product/priv-app/CarrierWifi/CarrierWifi.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "SatelliteGateway-Phone-v96792000",
+    apk: "proprietary/product/priv-app/SatelliteGateway-Phone-v96792000/SatelliteGateway-Phone-v96792000.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "PixelNfc",
+    owner: "google",
+    apk: "proprietary/system_ext/priv-app/PixelNfc/PixelNfc.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "AICorePrebuilt-aicore_20260302.01_RC00",
+    apk: "proprietary/product/priv-app/AICorePrebuilt-aicore_20260302.01_RC00/AICorePrebuilt-aicore_20260302.01_RC00.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "AmbientStreaming",
+    apk: "proprietary/product/priv-app/AmbientStreaming/AmbientStreaming.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "CreativeAssistant",
+    apk: "proprietary/product/priv-app/CreativeAssistant/CreativeAssistant.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "PixelAIPrebuilt",
+    apk: "proprietary/product/priv-app/PixelAIPrebuilt/PixelAIPrebuilt.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "PixelSensePrebuilt",
+    apk: "proprietary/product/priv-app/PixelSensePrebuilt/PixelSensePrebuilt.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    product_specific: true,
 }

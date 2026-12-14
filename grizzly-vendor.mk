@@ -6,6 +6,21 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/google/grizzly
 
 PRODUCT_COPY_FILES += \
+    vendor/google/grizzly/proprietary/system_ext/etc/wifi/wpa_supplicant_mainline_overlay.conf:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/wifi/wpa_supplicant_mainline_overlay.conf \
+    vendor/google/grizzly/proprietary/system_ext/etc/wifi/p2p_supplicant_mainline_overlay.conf:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/wifi/p2p_supplicant_mainline_overlay.conf \
+    vendor/google/grizzly/proprietary/product/etc/felica/mfs.cfg:$(TARGET_COPY_OUT_PRODUCT)/etc/felica/mfs.cfg \
+    vendor/google/grizzly/proprietary/product/etc/felica/mfm.cfg:$(TARGET_COPY_OUT_PRODUCT)/etc/felica/mfm.cfg \
+    vendor/google/grizzly/proprietary/product/etc/felica/common.cfg:$(TARGET_COPY_OUT_PRODUCT)/etc/felica/common.cfg \
+    vendor/google/grizzly/proprietary/product/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_PRODUCT)/etc/libnfc-nci.conf \
+    vendor/google/grizzly/proprietary/product/etc/default-permissions/default-permissions_com.google.android.apps.carrier.carrierwifi.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/default-permissions_com.google.android.apps.carrier.carrierwifi.xml \
+    vendor/google/grizzly/proprietary/product/etc/sysconfig/preinstalled-packages-camera-services-common.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/preinstalled-packages-camera-services-common.xml \
+    vendor/google/grizzly/proprietary/product/etc/sysconfig/preinstalled-packages-camera-services-base.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/preinstalled-packages-camera-services-base.xml \
+    vendor/google/grizzly/proprietary/product/etc/sysconfig/GoogleCamera_6gb_or_more_ram.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/GoogleCamera_6gb_or_more_ram.xml \
+    vendor/google/grizzly/proprietary/product/etc/permissions/privapp-permissions_com.google.android.apps.carrier.carrierwifi.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions_com.google.android.apps.carrier.carrierwifi.xml \
+    vendor/google/grizzly/proprietary/product/etc/ambient/matcher_tah.leveldb:$(TARGET_COPY_OUT_PRODUCT)/etc/ambient/matcher_tah.leveldb \
+    vendor/google/grizzly/proprietary/product/etc/firmware/music_detector.descriptor:$(TARGET_COPY_OUT_PRODUCT)/etc/firmware/music_detector.descriptor \
+    vendor/google/grizzly/proprietary/product/etc/firmware/music_detector.sound_model_tflite:$(TARGET_COPY_OUT_PRODUCT)/etc/firmware/music_detector.sound_model_tflite \
+    vendor/google/grizzly/proprietary/product/etc/firmware/music_detector.sound_model:$(TARGET_COPY_OUT_PRODUCT)/etc/firmware/music_detector.sound_model \
     vendor/google/grizzly/proprietary/product/etc/CarrierSettings/019mobile_il.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/019mobile_il.pb \
     vendor/google/grizzly/proprietary/product/etc/CarrierSettings/1and1_de.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/1and1_de.pb \
     vendor/google/grizzly/proprietary/product/etc/CarrierSettings/1global_bootstrap.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/1global_bootstrap.pb \
@@ -709,7 +724,23 @@ PRODUCT_COPY_FILES += \
     vendor/google/grizzly/proprietary/system_ext/priv-app/EuiccSupportPixel-P23/DKA_0303_03x_25.up:$(TARGET_COPY_OUT_SYSTEM_EXT)/priv-app/EuiccSupportPixel-P23/DKA_0303_03x_25.up \
     vendor/google/grizzly/proprietary/system_ext/priv-app/EuiccSupportPixel-P23/esim-full-v1.img:$(TARGET_COPY_OUT_SYSTEM_EXT)/priv-app/EuiccSupportPixel-P23/esim-full-v1.img
 
+PRODUCT_COPY_FILES += \
+    vendor/google/grizzly/proprietary/product/overlay/PearlOverlay2024.apk:$(TARGET_COPY_OUT_PRODUCT)/overlay/PearlOverlay2024.apk \
+    vendor/google/grizzly/proprietary/product/overlay/PixelBatteryHealthOverlay.apk:$(TARGET_COPY_OUT_PRODUCT)/overlay/PixelBatteryHealthOverlay.apk \
+    vendor/google/grizzly/proprietary/product/overlay/PixelBatteryLotXOverlay.apk:$(TARGET_COPY_OUT_PRODUCT)/overlay/PixelBatteryLotXOverlay.apk \
+    vendor/google/grizzly/proprietary/product/overlay/PixelDisplayService__grizzly__auto_generated_rro_product.apk:$(TARGET_COPY_OUT_PRODUCT)/overlay/PixelDisplayService__grizzly__auto_generated_rro_product.apk \
+    vendor/google/grizzly/proprietary/product/overlay/TrafficLightFaceOverlay.apk:$(TARGET_COPY_OUT_PRODUCT)/overlay/TrafficLightFaceOverlay.apk
+
 PRODUCT_PACKAGES += \
+    PixelSensePrebuilt \
+    PixelAIPrebuilt \
+    CreativeAssistant \
+    AmbientStreaming \
+    AICorePrebuilt-aicore_20260302.01_RC00 \
+    PixelNfc \
+    SatelliteGateway-Phone-v96792000 \
+    CarrierWifi \
+    NowPlayingPrebuilt \
     com.google.edgetpu_app_service-V10-ndk \
     com.google.edgetpu_vendor_service-V2-ndk \
     libMIPC-native \
@@ -730,7 +761,6 @@ PRODUCT_PACKAGES += \
     CarrierSettings \
     EuiccGoogle \
     SCONE-v77459 \
-    SatelliteGateway-Phone \
     WfcActivation \
     CarrierSetup \
     EuiccGoogleOverlay \
